@@ -41,7 +41,7 @@ The steps/requirements for making the feature comes to life are outlined below.
 <ol>
 <li>Get the Excel-DNA.IntelliSense.xll from the releases page (get 64bit version if it's a 64bit Excel).</li>
 <li>Put the .xll in the "C:\Users\<b>UserName</b>\AppData\Roaming\Microsoft\AddIns\ExcelDna.IntelliSense.xll"</li>
-<li>Placing the .xll file inside the Addins folder is **NOT enough** to get it working!!!<br />
+<li>Placing the .xll file inside the Addins folder is <b>NOT enough</b> to get it working!!!<br />
 I found out the hard way.<br />
 After I placed the .xll, I can see it in Excel->Developer->Add-Ins but I can't make the checkmark stick.<br />
 Every time, I ticked and close it, it just went away.<br />
