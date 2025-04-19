@@ -74,6 +74,7 @@ In this section, I will try to outline the prerequisites/steps in setting up the
 
 ## 3.1.Ctrl+Shift+A key combination
 There is no extra effort needed to prepare for getting this type of help information.\
+The user just have to press Ctrl+Shift+a after typing like =toMMRDate( and leave the cursor on the right of open parenthesis, in the formula bar.\
 This is a builtin feature from Excel.
 
 ## 3.2.fx button help
