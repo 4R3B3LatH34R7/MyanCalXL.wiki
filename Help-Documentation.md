@@ -79,7 +79,7 @@ This is a builtin feature from Excel.
 ## 3.2.fx button help
 The fx button help requires running the registerUDF subroutine.\
 This could be done by either manually by users or ThisWorkbook.Open event which could be taken care of by me.\
-But if the users just want to use the UDF in workbooks other than the provided one, they will have to manually add code in that another workbook's ThisWorkbook.Open event or manually run the sub in that Workbook.\
+But if the users just want to use the UDF in workbooks other than the provided one, they will have to manually add code in that another workbook's ThisWorkbook.Open event or manually run the sub in that Workbook.
 
 ## 3.3.Excel-DNA Intellisense
 This is the best help method but it requires the most complicated steps.\
